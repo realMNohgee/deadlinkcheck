@@ -1,4 +1,5 @@
 # deadlinkcheck 🏷️
+![CI](https://github.com/realMNohgee/deadlinkcheck/actions/workflows/ci.yml/badge.svg) ![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 **Find broken links in markdown files.** Zero dependencies, pure Python stdlib.
 
